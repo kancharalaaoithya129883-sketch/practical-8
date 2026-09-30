@@ -26,3 +26,5 @@ graph = {
 }
 
 bfs(graph, 'A')
+
+output:ABCDEF
