@@ -19,3 +19,6 @@ graph = {
 
 visited = set()
 dfs(graph, 'A', visited)
+
+
+OUTPUT: ABDECF
